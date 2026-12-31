@@ -1,4 +1,6 @@
 # F1 2027 World Drivers' Championship Prediction
+<img width="2560" height="1707" alt="image" src="https://github.com/user-attachments/assets/a624a7c0-387c-44ed-a77c-8370e61aa11b" />
+
 
 A fun data science project exploring whether historical Formula 1 results can help predict who will win the 2027 World Drivers' Championship (WDC).
 
